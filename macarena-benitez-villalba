@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8/">
+    <title>CV-Macarena, Benitez V.</title>
+</head>
+
+<body>
+    <header>
+        <img src="img/firma.png" alt="Firma del Autor" width="60" height="60" />
+        <h1>Macarena, Benitez Villalba</h1>
+        <h3>C.V</h3>
+        <nav>
+            <a href="#">sobre mi</a>
+            <a href="#">hobbies</a>
+            <a href="#">trayectoria</a>
+            <a href="#">software</a>
+            <a href="#">contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--Aca va a ser un hero-->
+        <section>
+            <img src="img/retrato.png" alt="Retrato" width="300" height="380" />
+            <h1>Bienvenidxs! Soy Maki</h1>
+            <h3>Estudiante de Diseño y Comunicación Visual</h3>
+
+            <!--Esto es un apartado-->
+            <article>
+                <h2>Sobre mi</h2>
+                <p>Tengo 25 años, vivo en Longchamps con mi pareja y mi hija gatuna. Soy de capricornio, me gusta
+                    cantar, bailar, los deportes, los juegos de mesa, las charlas profundas con amigos y pasarla bien.
+                    Considero que el diseño no es solo hacer "cosas lindas" es comunicar ideas, conectar con personas y
+                    resolver problemas visuales. Estoy a 9 materias de recibirme como Licenciada y con ganas de seguir
+                    aprendiendo.</p>
+            </article>
+        </section>
+
+        <!--Presentación sobre mi-->
+        <section>
+
+            <!--Este articulo va en fila con los textos que acompañan cada foto debajo-->
+            <article>
+                <h3>Mi lugar de creación</h3>
+                <img src="img/setup-1.jpg" alt="Setup-creativo" width="300" height="300" />
+                <p>Un rincón muy especial en donde actualmente estoy creando mi marca personal de diseño.</p>
+                <img src="img/setup-2.jpg" alt="Setup-escritura" width="300" height="300" />
+                <p>La escritura en mis días es fundamental, me ayuda a calmar mis pensamientos y bajar ideas.</p>
+                <img src="img/setup-3.jpg" alt="Setup-energía" width="300" height="300" />
+                <p>Desconectar para volver a concetar, respirar aire fresco, escuchar al cuerpo y descansar.</p>
+                <img src="img/setup-4.jpg" alt="Setup-alimentación" width="300" height="300" />
+                <p>Mi combustible de preferencia, las meriendas bien completas para recargar energías.</p>
+            </article>
+
+            <!--Este articulo va en fila con los textos que acompañan cada foto debajo-->
+            <article>
+                <h3>Transformo miradas y enseño sobre el autocuidado de la piel</h3>
+                <img src="img/kosmika-1.jpg" alt="Logo-Kosmika beauty" width="300" height="300" />
+                <p>Kosmika es mi bajada a tierra y conexión con las personas, profesión que disfruto hacer.</p>
+                <img src="img/kosmika-2.jpg" alt="Servicio-Higiene facial" width="300" height="300" />
+                <p>Soy cosmetóloga y especialista en cejas y pestañas desde 2022.</p>
+                <img src="img/kosmika-3.jpg" alt="Servicio-Lifting de pestañas" width="300" height="300" />
+                <p>Darles más confianza y seguridad es mi objetivo en este rubro.</p>
+                <img src="img/kosmika-4.jpg" alt="Servicio-Full cejas" width="300" height="300" />
+                <p>Tener de socia a mi mama hace que disfrute aún mas elegir este trabajo.</p>
+            </article>
+
+        </section>
+
+        <!--Las imagenes iran en columna con el texto a la derecha-->
+        <section>
+            <article>
+                <h2>Hobbies</h2>
+                <h3>Fútbol</h3>
+                <img src="img/futbol.jpg" alt="Hobbie-Futbol" width="150" height="150" />
+                <p>Juego al fútbol amateur y mi equipo se llama "Furia".</p>
+                <h3>Dibujar</h3>
+                <img src="img/dibujar.jpg" alt="Hobbie-dibujos" width="150" height="150" />
+                <p>Mi pasatiempo favorito donde dejo fluir la creatividad.</p>
+                <h3>Gimnasio</h3>
+                <img src="img/gym.jpg" alt="Hobbie-gym" width="150" height="150" />
+                <p>Me gusta entrenar y siempre el deporte formo parte de mis días.</p>
+            </article>
+
+            <!--Esto sería la tercer columna con las imagenes y el texto a la derecha-->
+            <article>
+                <h3>Leer</h3>
+                <img src="img/leer.jpg" alt="Hobbie-lectura" width="150" height="150" />
+                <p>Me gusta reflexionar, la introspección y la lectura.</p>
+                <h3>hockey</h3>
+                <img src="img/hockey.jpg" alt="Hobbie-hockey" width="150" height="150" />
+                <p>Jugue en el Club Banfield y hoy en día juego esporádicamente.</p>
+                <h3>Cerámica</h3>
+                <img src="img/ceramica.jpg" alt="Hobbie-Cerámica" width="150" height="150" />
+                <p>Lo considero una terapia para disfrutar del momento y controlar la paciencia.</p>
+            </article>
+        </section>
+
+        <!--Esto irá en dos columnas, imagenes lado izquierdo, texto lado derecho-->
+        <section>
+            <h2>Trayectoria</h2>
+            <h3>Community Manager</h3>
+            <p>Fuí creadora de contenido para pequeños empredimientos, mi trabajo consistía en múltiples
+                tareas desde contestar mensajes hasta realizar diseños de piezas de comunicación. Edición de videos y
+                fotografía de productos/ servicios.</p>
+            <h3>Diseñadora freelance</h3>
+            <p>Trabaje para la empresa "Desseo" esmaltes creando su identidad visual. Descubrí el mundo del branding y
+                fui diseñando proyectos para diferentes marcas. Realicé manuales, diseño de logos, flyers,
+                ilustraciones, entre otras cosas.</p>
+            <h3>Cosmetóloga y Lashita</h3>
+            <p>Actualmente me dedico a esta profesión, realizo visagismo en cejas que es el diseño previo para un buen
+                resultado. Estoy en constante aprendizaje para sumar diferentes técnicas y seguir ayudando a mejorar y
+                cuidad miradas y pieles revolucionadas.</p>
+        </section>
+
+        <!--Esto será una fila con los elementos alineados-->
+        <section>
+            <h2>Software</h2>
+            <img src="img/logo-ps.png" alt="Logo-Photoshop" width="60" height="60" />
+            <img src="img/logo-ai.png" alt="Logo-Illustrator" width="60" height="60" />
+            <img src="img/logo-id.png" alt="Logo-Indesign" width="60" height="60" />
+            <img src="img/logo-excel.png" alt="Logo-Excel" width="60" height="60" />
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Contacto</h2>
+        <p>Tel: 1169034930</p>
+        <p>Email: macarena.benitez@outlook.com.ar</p>
+        <p>Redes Sociales: </p>
+        <ul>
+
+            <li>
+                <img src="img/logo-instagram.png" alt="Logo-instagram" width="30" height="30" />
+                <a href="#">Instagram</a>
+            </li>
+
+            <li>
+                <img src="img/logo-tiktok.png" alt="Logo-tiktok" width="30" height="30" />
+                <a href="#">Tiktok</a>
+            </li>
+
+        </ul>
+    </footer>
+</body>
+
+</html>
